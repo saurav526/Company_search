@@ -1,3 +1,4 @@
+// Serverless API handler that checks Gemini availability, queries Gemini 2.5 Flash with registry context, and records telemetry metrics.
 import { metric } from '@vercel/functions';
 
 interface ChatTurn {
