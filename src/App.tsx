@@ -1,3 +1,4 @@
+// Main application shell that wires search, filters, URL state, pagination, CSV export, compare dock, and AI chat together.
 import { useEffect, useMemo, useState } from 'react';
 import { Bot, ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { AiChatDrawer } from './components/AiChatDrawer';
