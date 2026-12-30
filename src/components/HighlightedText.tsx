@@ -1,3 +1,4 @@
+// Safely merges character index spans to highlight matched letters inside company names, old names, and CINs.
 import type { HighlightSpan } from '../lib/search/types';
 
 interface HighlightedTextProps {
