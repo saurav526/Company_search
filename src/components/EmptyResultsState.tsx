@@ -1,3 +1,4 @@
+// Friendly zero-match panel that explains active filter conflicts and offers one-click recovery suggestions.
 import { ArrowRight, Bot, FilterX, HelpCircle, RotateCcw, SearchX } from 'lucide-react';
 import type {
   FilterRelaxationCounts,
