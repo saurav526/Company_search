@@ -162,3 +162,5 @@ npm run build
 | `GEMINI_API_KEY` *(or `GOOGLE_GENERATIVE_AI_API_KEY`)* | Optional | Server-side key used by [`api/ai-chat.ts`](api/ai-chat.ts) to call `gemini-2.5-flash`. If omitted, the app runs its local grounded analytics engine automatically and lets users optionally supply a session key via **AI Chat → Add Key** (`sessionStorage`). |
 
 Static assets and serverless routes deploy cleanly on Vercel with [`vercel.json`](vercel.json), serving `/companies.csv` with `Content-Type: text/csv; charset=utf-8` and `Cache-Control: public, max-age=3600`.
+
+<!-- Product documentation explaining the project purpose, dataset layout, search & AI design, local commands, and deployment setup. -->
