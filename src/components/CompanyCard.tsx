@@ -1,3 +1,4 @@
+// Displays a single company card with CIN, status pill, former name, paid-up capital, and compare toggle.
 import { useState } from 'react';
 import {
   ArrowRight,
