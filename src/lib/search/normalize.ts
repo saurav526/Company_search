@@ -1,3 +1,4 @@
+// Cleans queries, expands abbreviations like Pvt/Ltd, generates Indian phonetic keys, and fixes CIN OCR typos.
 const MODIFIER_SYNONYMS: Record<string, string> = {
   pvt: 'private',
   pvte: 'private',
