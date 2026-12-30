@@ -1,3 +1,4 @@
+// Bottom footer showing keyboard shortcuts and a direct download link for the 600-company CSV dataset.
 import { Download } from 'lucide-react';
 
 export function Footer({ totalCompanies }: { totalCompanies: number }) {
