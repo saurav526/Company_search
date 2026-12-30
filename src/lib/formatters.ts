@@ -1,3 +1,4 @@
+// Decodes 21-character Indian CINs, formats INR currency and dates, and converts filtered records into CSV text.
 import type { CompanyRecord } from './search/types';
 
 export interface DecodedCin {
