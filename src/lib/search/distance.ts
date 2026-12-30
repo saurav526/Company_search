@@ -1,3 +1,4 @@
+// Calculates typo edit distances and character bigram similarity scores between query words and company names.
 /**
  * Optimal String Alignment (restricted Damerau-Levenshtein) edit distance.
  * Treats adjacent character transpositions (e.g. "Chnadika" -> "Chandika" or
