@@ -1,3 +1,4 @@
+// Slide-over inspector drawer showing decoded CIN details, due-diligence status notes, and same-name sibling companies.
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import {
