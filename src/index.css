@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --surface: oklch(0.984 0.005 245);
+  --surface-elevated: oklch(1 0 0);
+  --surface-tinted: oklch(0.962 0.01 248);
+  --ink: oklch(0.185 0.025 255);
+  --ink-muted: oklch(0.46 0.02 255);
+  --accent: oklch(0.52 0.19 258);
+  --accent-hover: oklch(from var(--accent) calc(l - 0.06) c h);
+  --accent-soft: oklch(from var(--accent) 0.95 0.04 h);
+
+  --stage-from: oklch(0.17 0.042 255);
+  --stage-via: oklch(0.22 0.048 250);
+  --stage-to: oklch(0.14 0.036 260);
+
+  --text-hero: clamp(1.95rem, 3.6vw + 0.8rem, 3.25rem);
+  --text-h2: clamp(1.375rem, 2vw + 0.75rem, 2rem);
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--surface);
+  color: var(--ink);
+  scroll-behavior: smooth;
+}
+
+.font-display-hero {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.tabular-numerals {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Perceptual OKLCH dark sovereign stage gradient */
+.studio-hero-stage {
+  background: linear-gradient(
+    135deg in oklch,
+    var(--stage-from) 0%,
+    var(--stage-via) 52%,
+    var(--stage-to) 100%
+  );
+  position: relative;
+}
+
+/* Anti-banding 2% inline SVG micro-grain overlay */
+.studio-grain::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.hero-gradient-text {
+  background: linear-gradient(
+    96deg in oklch,
+    oklch(0.96 0.02 240) 0%,
+    oklch(0.84 0.12 222) 52%,
+    oklch(0.82 0.11 196) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@layer utilities {
+  .perspective-stage {
+    perspective: 1200px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .depth-z-sm {
+    transform: translateZ(12px);
+  }
+  .depth-z-md {
+    transform: translateZ(24px);
+  }
+  .depth-z-lg {
+    transform: translateZ(36px);
+  }
+}
+
+/* Subtle diagonal sheen for primary registry pill / spotlight CTA */
+.shimmer-sweep {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer-sweep::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-115%);
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.18) 50%,
+    transparent 80%
+  );
+  animation: shimmerSweep 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-115%);
+  }
+  38%,
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .shimmer-sweep::after {
+    animation: none !important;
+  }
+}
