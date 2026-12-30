@@ -1,3 +1,4 @@
+// Floating bottom comparison dock and modal to inspect up to three similarly named companies side by side.
 import { AnimatePresence, motion } from 'framer-motion';
 import { Scale, X } from 'lucide-react';
 import {
