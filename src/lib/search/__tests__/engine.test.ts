@@ -1,3 +1,4 @@
+// Automated Vitest tests covering CSV loading, CIN decoding, typos, phonetic matches, old names, and AI assistant analytics.
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
