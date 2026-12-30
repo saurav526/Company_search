@@ -1,3 +1,4 @@
+// Configures custom display/body/mono fonts and OKLCH brand colors for Tailwind CSS utilities.
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
