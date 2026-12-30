@@ -1,3 +1,4 @@
+// Sticky top navigation bar with brand title, compare count, filtered CSV export, AI chat button, and full CSV download.
 import { Bot, Download, FileSpreadsheet, Scale, ShieldCheck } from 'lucide-react';
 
 interface HeaderProps {
