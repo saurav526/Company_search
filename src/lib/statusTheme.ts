@@ -1,3 +1,4 @@
+// Maps each company status to its color styling and short CA/legal due-diligence explanation.
 import type { CompanyStatus } from './search/types';
 
 export interface StatusTheme {
