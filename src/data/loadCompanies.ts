@@ -1,3 +1,4 @@
+// Parses the 600-company CSV dataset and builds precomputed phonetic tokens, CIN tails, and same-name counts.
 import companiesCsv from './companies.csv?raw';
 import { cleanCin, indianPhoneticKey, tokenizeCompanyText } from '../lib/search/normalize';
 import type { CompanyRecord, CompanyStatus } from '../lib/search/types';
