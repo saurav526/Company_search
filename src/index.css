@@ -1,3 +1,4 @@
+/* Global CSS foundation defining OKLCH color variables, fluid typography, dark hero gradients, and 3D card helpers. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
