@@ -1,3 +1,4 @@
+// Runs the multi-stage search engine across names, former names, and CINs along with filters, highlights, and suggestions.
 import { bigramDice, damerauLevenshtein } from './distance';
 import {
   cleanCin,
