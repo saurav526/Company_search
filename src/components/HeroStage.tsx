@@ -1,3 +1,4 @@
+// Hero search banner featuring the main search input, `/` keyboard shortcut, quick test chips, and 3D spotlight preview.
 import { useEffect, useRef } from 'react';
 import { Bot, Search, Sparkles, X } from 'lucide-react';
 import type { RankedCompany } from '../lib/search/types';
