@@ -1,3 +1,5 @@
+# Lists build outputs, dependencies, logs, and secret env files that Git should not track.
+
 # Dependencies
 node_modules/
 
