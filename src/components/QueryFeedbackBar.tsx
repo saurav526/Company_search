@@ -1,3 +1,4 @@
+// Contextual banner that handles long pasted text, detected state/status intent, old-name hits, and homonym warnings.
 import { AlertTriangle, CheckCircle2, Filter, History, Layers, Scissors } from 'lucide-react';
 import type { CompanyStatus, QueryAnalysis } from '../lib/search/types';
 
