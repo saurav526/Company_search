@@ -1,3 +1,4 @@
+// Shared TypeScript interfaces and types for company records, search filters, highlights, and ranked results.
 export type CompanyStatus = 'Active' | 'Amalgamated' | 'Under Liquidation' | 'Strike Off';
 
 export type SortOption =
