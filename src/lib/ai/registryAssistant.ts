@@ -1,3 +1,4 @@
+// Extracts user intent, builds grounded registry context for Gemini, and provides a prompt-adaptive local analytics engine.
 import {
   decodeCin,
   formatIncorporationDate,
