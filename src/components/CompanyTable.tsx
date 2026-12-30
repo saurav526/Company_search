@@ -1,3 +1,4 @@
+// Renders company search results in a compact table layout for desktop side-by-side scanning.
 import { useState } from 'react';
 import { Check, Copy, History, Scale } from 'lucide-react';
 import {
