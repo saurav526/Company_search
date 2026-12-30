@@ -1,3 +1,4 @@
+// Interactive 3D spotlight card in the hero section that responds smoothly to cursor movement and previews a featured company.
 import { useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowUpRight, Building2, Calendar, Copy, Check, History, IndianRupee, MapPin } from 'lucide-react';
