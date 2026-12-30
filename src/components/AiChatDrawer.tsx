@@ -1,3 +1,4 @@
+// Slide-over AI chat drawer that sends questions to Gemini 2.5 Flash or runs the built-in local analytics assistant.
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import {
