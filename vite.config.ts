@@ -1,3 +1,4 @@
+// Configures Vite to compile React/TypeScript and serve the app locally on port 5173.
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
