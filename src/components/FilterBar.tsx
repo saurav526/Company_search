@@ -1,3 +1,4 @@
+// Toolbar with status tabs, multi-state filter dropdown, old-name toggle, sort selector, and card/table switcher.
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import {
